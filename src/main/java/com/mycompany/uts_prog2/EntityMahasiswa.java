@@ -16,10 +16,10 @@ public class EntityMahasiswa {
     // variabel tersebut
 
 
-    // Ada dua konstruktor namun sama-sama tidak digunakan
     // Aku memilih menggunakan set di main class main
-    public void mahasiswa() {}
-    public void mahasiswa(String nm) {nama = nm;}
+    public EntityMahasiswa() {}
+    public EntityMahasiswa(String nm, String no, String smst, String prod) {
+        nama = nm; npm = no; semester = smst; prodi = prod;}
 
     public void setNama(String nm) {this.nama = nm;}
     public void setNPM(String id) {this.npm = id;}
